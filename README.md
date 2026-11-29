@@ -1,21 +1,28 @@
-Flavorly – AI-Powered Recipe & Meal Planning Website
 
-Project Description
+# Flavorly – Recipe Discovery Website
 
-Flavorly is an interactive recipe and meal planning website that uses Claude AI to generate recipes based on available ingredients.
+Flavorly is a food recipe website designed to help users explore recipes through an engaging and user-friendly interface. The project was developed using HTML, CSS, and JavaScript with assistance from Claude AI.
 
-Technologies Used
+ Features
 
-- HTML
-- CSS
+- Explore and discover food recipes.
+- User-friendly and visually appealing interface.
+- Interactive website elements.
+- Responsive design for different screen sizes. <!-- Keep only if your website supports it. -->
+
+ Technologies Used
+
+- HTML5
+- CSS3
 - JavaScript
-- Claude AI
+- Claude AI (AI-assisted development)
 
-Features
+ Development
 
-- Ingredient-based recipe generation
-- Recipe search
-- Dietary filters
-- Weekly meal planning
-- Favourite recipes
-- Shopping list with combined ingredients
+Claude AI was used to assist with code generation and website development. The generated code was reviewed and adapted during the development process.
+
+Project Purpose
+
+This project demonstrates the development of a recipe website using web technologies and AI-assisted coding.
+
+
